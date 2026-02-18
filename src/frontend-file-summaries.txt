@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining all routes (Home, About, Products, Services, Contact, Admin) with ThemeProvider and Toaster for notifications.",
+  "frontend/src/components/layout/SiteLayout.tsx": "Root layout component that wraps all pages with Header, main content area (Outlet), and Footer.",
+  "frontend/src/components/layout/Header.tsx": "Compact header component with reduced height (h-16), smaller logo (h-9 w-9), smaller brand text (text-lg), and tighter desktop navigation spacing (gap-5) while maintaining mobile sheet functionality.",
+  "frontend/src/components/layout/Footer.tsx": "Compact footer with reduced vertical padding (py-8), tighter grid gaps (gap-6), smaller logo (h-8 w-8), and reduced spacing throughout while keeping all sections and links intact.",
+  "frontend/src/pages/HomePage.tsx": "Home page with compact hero section (py-12/py-16), reduced section padding throughout (py-12), tighter heading blocks (mb-10), smaller grid gaps (gap-5), and constrained hero image height while maintaining all content and functionality.",
+  "frontend/src/pages/AboutPage.tsx": "About page with compact hero (py-12/py-16), reduced section padding (py-12), tighter grid gaps (gap-10/gap-6), and smaller spacing throughout while preserving all story content, values cards, and mission statement.",
+  "frontend/src/pages/ProductsPage.tsx": "Products page with compact hero (py-12/py-16), reduced section padding (py-10/py-12), tighter grid gaps (gap-5/gap-6), and smaller heading blocks (mb-10) while maintaining category visual, categories grid, product gallery, and features sections.",
+  "frontend/src/pages/ServicesPage.tsx": "Services page with compact hero (py-12/py-16), reduced section padding (py-12), tighter grid gaps (gap-6), smaller process step spacing (gap-5/space-y-6), and reduced icon sizes while keeping all service cards, process steps, and capabilities intact.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with compact hero (py-12/py-16), reduced section padding (py-12), tighter grid gaps (gap-10/gap-5), and smaller card spacing while maintaining contact information cards and inquiry form.",
+  "frontend/src/pages/AdminInquiriesPage.tsx": "Admin-only page requiring Internet Identity authentication, displaying all submitted inquiries with profile setup modal and access control.",
+  "frontend/src/components/contact/InquiryForm.tsx": "Compact inquiry form with reduced vertical rhythm (space-y-4, space-y-1.5), fewer textarea rows (5), and tighter field spacing while maintaining validation and success/error states.",
+  "frontend/src/components/auth/LoginButton.tsx": "Internet Identity login/logout button with loading states and query cache clearing on logout.",
+  "frontend/src/components/auth/ProfileSetupModal.tsx": "Modal dialog prompting authenticated users to enter their name on first login, preventing dismissal until profile is saved.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including user profile management (get/save) and inquiry operations (create/list with admin authorization).",
+  "frontend/src/index.css": "Global styles with warm earthy OKLCH color palette (amber/orange primary) for both light and dark modes, avoiding blue/purple as requested.",
+  "frontend/index.html": "HTML entry point with SEO meta tags, Open Graph tags referencing the generated og-image asset, and site description for Aryan Worldwide.",
+  "frontend/src/data/productGallery.ts": "Single source of truth for Product Gallery items containing 21 gallery items (12 original + 9 newly uploaded) with unique IDs, image paths, English alt text, captions, and filterable categories including the new \"Seasonal Décor\" category.",
+  "frontend/src/components/products/ProductGallery.tsx": "Product gallery with compact filter buttons (size=\"sm\", gap-2), reduced grid gaps (gap-4), and tighter card padding (p-3) while maintaining category filtering and lightbox functionality.",
+  "frontend/src/components/home/GalleryPreview.tsx": "Gallery preview component with reduced spacing (space-y-6, gap-5) and tighter card padding (p-3) while maintaining the 6-item preview grid and link to full gallery.",
+  "frontend/tailwind.config.js": "Tailwind configuration with reduced container padding (1rem default, 1.5rem for larger screens) and slightly smaller max-width (1360px) for a more compact app-like layout."
+}

@@ -1,0 +1,98 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-reduce-global-layout-spacing-to-make-the-site-feel-more-compact-and-app-like-by-tightening-default-container-padding-vertical-section-spacing-and-inter-component-gaps-across-all-main-pages-home-about-products-services-contact-while-keeping-the-current-visual-theme-and-all-content-intact",
+      "featureTitle": "Reduce global layout spacing to make the site feel more compact and app-like by tightening default container padding, vertical section spacing, and inter-component gaps across all main pages (Home, About, Products, Services, Contact) while keeping the current visual theme and all content intact.",
+      "files": [
+        "frontend/src/components/contact/InquiryForm.tsx",
+        "frontend/src/components/home/GalleryPreview.tsx",
+        "frontend/src/components/products/ProductGallery.tsx",
+        "frontend/src/pages/AboutPage.tsx",
+        "frontend/src/pages/ContactPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ProductsPage.tsx",
+        "frontend/src/pages/ServicesPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-make-the-header-and-footer-more-compact-by-reducing-their-vertical-height-padding-and-tightening-typography-and-spacing-while-preserving-current-navigation-structure-and-responsiveness-desktop-nav-mobile-sheet-menu-update-header-and-footer-implementations-accordingly",
+      "featureTitle": "Make the header and footer more compact by reducing their vertical height/padding and tightening typography and spacing, while preserving current navigation structure and responsiveness (desktop nav + mobile sheet menu). Update Header and Footer implementations accordingly.",
+      "files": [
+        "frontend/src/components/layout/Footer.tsx",
+        "frontend/src/components/layout/Header.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-hero-sections-on-all-pages-to-be-more-compact-by-reducing-hero-vertical-padding-and-slightly-tightening-heading-subheading-sizing-and-spacing-while-maintaining-the-same-english-user-facing-text-and-the-existing-hero-visuals-including-the-hero-banner-image-on-the-home-page",
+      "featureTitle": "Update hero sections on all pages to be more compact by reducing hero vertical padding and slightly tightening heading/subheading sizing and spacing, while maintaining the same English user-facing text and the existing hero visuals (including the hero-banner image on the Home page).",
+      "files": [
+        "frontend/src/pages/AboutPage.tsx",
+        "frontend/src/pages/ContactPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ProductsPage.tsx",
+        "frontend/src/pages/ServicesPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-adjust-tailwind-container-defaults-in-frontend-tailwind-config-js-and-or-shared-layout-patterns-so-the-site-uses-slightly-smaller-horizontal-padding-and-a-more-compact-maximum-width-where-appropriate-without-breaking-responsiveness",
+      "featureTitle": "Adjust Tailwind container defaults (in frontend/tailwind.config.js) and/or shared layout patterns so the site uses slightly smaller horizontal padding and a more compact maximum width where appropriate, without breaking responsiveness.",
+      "files": [
+        "frontend/src/pages/AboutPage.tsx",
+        "frontend/src/pages/ContactPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ProductsPage.tsx",
+        "frontend/src/pages/ServicesPage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

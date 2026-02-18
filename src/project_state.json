@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 17,
+  "summary": "Create a company website for Aryan Worldwide, an exporter of decorative items.",
+  "architectural_notes": [
+    "Current logo asset filename is company-logo.png; replace header logo with the new uploaded logo using this filename/path as reference.",
+    "Update Contact details to: Phone: +91 11 41015023; Email: info@aryanworldwide.in; Address: 530, Bandh Road, Deoli, Near Khanpur, New Delhi 110062.",
+    "User requests the uploaded logo image to be shown/placed on the About Us page (About section)."
+  ],
+  "known_issues": [
+    "Build/deploy is currently blocked by an internal configuration error (requires Caffeine team support).",
+    "Some uploaded product images are not visible in the catalog/gallery; needs investigation and fix so all uploaded images display."
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-marketing-website-for-the-company-aryan-worldwide-export-of-decorative-items-with-core-pages-sections-home-hero-value-proposition-about-products-catalog-overview-categories-sample-items-export-services-process-capabilities-and-contact-contact-details-inquiry-form-all-user-facing-text-must-be-in-english",
+      "title": "Create a responsive marketing website for the company “Aryan Worldwide” (export of decorative items) with core pages/sections: Home (hero + value proposition), About, Products/Catalog overview (categories + sample items), Export/Services (process/capabilities), and Contact (contact details + inquiry form). All user-facing text must be in English.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-coherent-visual-theme-appropriate-for-a-premium-decorative-items-exporter-and-apply-it-consistently-across-the-site-color-palette-typography-spacing-and-component-styling-avoid-using-blue-purple-as-the-primary-brand-colors",
+      "title": "Add a coherent visual theme appropriate for a premium decorative-items exporter and apply it consistently across the site (color palette, typography, spacing, and component styling). Avoid using blue/purple as the primary brand colors.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-contact-inquiry-form-name-email-company-message-with-client-side-validation-and-a-success-error-state-on-successful-submit-persist-inquiries-in-the-motoko-backend-and-expose-an-authenticated-only-admin-view-to-list-received-inquiries",
+      "title": "Implement a Contact inquiry form (name, email, company, message) with client-side validation and a success/error state. On successful submit, persist inquiries in the Motoko backend and expose an authenticated-only admin view to list received inquiries.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-basic-seo-and-sharing-defaults-per-page-document-titles-a-site-wide-meta-description-and-an-open-graph-preview-image-reference-for-the-homepage",
+      "title": "Add basic SEO and sharing defaults: per-page document titles, a site-wide meta description, and an Open Graph preview image reference for the homepage.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-and-use-static-generated-images-in-the-frontend-under-frontend-public-assets-generated-as-the-site-s-logo-and-key-marketing-visuals",
+      "title": "Create and use static generated images in the frontend under frontend/public/assets/generated as the site’s logo and key marketing visuals.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-product-gallery-section-to-the-products-page-that-displays-a-responsive-grid-of-product-images-with-captions-using-static-assets-stored-under-frontend-public-assets-generated",
+      "title": "Add a new \"Product Gallery\" section to the Products page that displays a responsive grid of product images with captions, using static assets stored under frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-product-gallery-support-basic-browsing-interactions-category-filtering-matching-the-existing-product-categories-and-a-click-to-view-enlarged-preview-lightbox-dialog-with-next-previous-navigation",
+      "title": "In the Product Gallery, support basic browsing interactions: category filtering (matching the existing product categories) and a click-to-view enlarged preview (lightbox/dialog) with next/previous navigation.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-small-gallery-preview-section-to-the-home-page-that-shows-a-subset-of-gallery-images-and-links-to-the-full-products-page-gallery",
+      "title": "Add a small \"Gallery Preview\" section to the Home page that shows a subset of gallery images and links to the full Products page gallery.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-site-logo-with-the-user-uploaded-image-by-updating-the-existing-logo-asset-named-company-logo-png-and-ensuring-the-header-and-footer-display-this-updated-logo",
+      "title": "Replace the site logo with the user-uploaded image by updating the existing logo asset named \"company-logo.png\" and ensuring the header and footer display this updated logo.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-about-us-page-copy-on-the-about-page-frontend-src-pages-aboutpage-tsx-to-use-the-user-provided-about-us-text-preserve-english-only-user-facing-text-and-ensure-the-full-text-is-visible-and-well-formatted-paragraph-spacing-line-breaks-and-responsive-typography",
+      "title": "Update the About Us page copy on the About page (frontend/src/pages/AboutPage.tsx) to use the user-provided “About Us” text. Preserve English-only user-facing text and ensure the full text is visible and well-formatted (paragraph spacing, line breaks, and responsive typography).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-page-contact-details-to-use-the-user-provided-phone-number-email-address-and-physical-address-replacing-the-current-placeholder-values",
+      "title": "Update the Contact page contact details to use the user-provided phone number, email address, and physical address, replacing the current placeholder values.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-footer-contact-section-to-use-the-user-provided-phone-number-email-address-and-physical-address-replacing-the-current-placeholder-values",
+      "title": "Update the footer contact section to use the user-provided phone number, email address, and physical address, replacing the current placeholder values.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-frontend-src-data-productgallery-ts-to-include-new-galleryitem-entries-for-each-uploaded-file-with-an-english-alt-text-an-english-caption-and-a-category-value-that-works-with-the-existing-category-filter-ui",
+      "title": "Update frontend/src/data/productGallery.ts to include new GalleryItem entries for each uploaded file with an English alt text, an English caption, and a category value that works with the existing category filter UI.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-user-uploaded-logo-image-file-whatsapp-image-2026-02-18-at-12-59-27-pm-jpeg-to-the-about-us-page-frontend-src-pages-aboutpage-tsx-so-it-is-visibly-displayed-in-the-story-section-logo-branding-area-with-responsive-sizing-and-appropriate-spacing",
+      "title": "Add the user-uploaded logo image (file: \"WhatsApp Image 2026-02-18 at 12.59.27 PM.jpeg\") to the About Us page (frontend/src/pages/AboutPage.tsx) so it is visibly displayed in the Story section logo/branding area with responsive sizing and appropriate spacing.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-reduce-global-layout-spacing-to-make-the-site-feel-more-compact-and-app-like-by-tightening-default-container-padding-vertical-section-spacing-and-inter-component-gaps-across-all-main-pages-home-about-products-services-contact-while-keeping-the-current-visual-theme-and-all-content-intact",
+      "title": "Reduce global layout spacing to make the site feel more compact and app-like by tightening default container padding, vertical section spacing, and inter-component gaps across all main pages (Home, About, Products, Services, Contact) while keeping the current visual theme and all content intact.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-header-and-footer-more-compact-by-reducing-their-vertical-height-padding-and-tightening-typography-and-spacing-while-preserving-current-navigation-structure-and-responsiveness-desktop-nav-mobile-sheet-menu-update-header-and-footer-implementations-accordingly",
+      "title": "Make the header and footer more compact by reducing their vertical height/padding and tightening typography and spacing, while preserving current navigation structure and responsiveness (desktop nav + mobile sheet menu). Update Header and Footer implementations accordingly.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-hero-sections-on-all-pages-to-be-more-compact-by-reducing-hero-vertical-padding-and-slightly-tightening-heading-subheading-sizing-and-spacing-while-maintaining-the-same-english-user-facing-text-and-the-existing-hero-visuals-including-the-hero-banner-image-on-the-home-page",
+      "title": "Update hero sections on all pages to be more compact by reducing hero vertical padding and slightly tightening heading/subheading sizing and spacing, while maintaining the same English user-facing text and the existing hero visuals (including the hero-banner image on the Home page).",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-adjust-tailwind-container-defaults-in-frontend-tailwind-config-js-and-or-shared-layout-patterns-so-the-site-uses-slightly-smaller-horizontal-padding-and-a-more-compact-maximum-width-where-appropriate-without-breaking-responsiveness",
+      "title": "Adjust Tailwind container defaults (in frontend/tailwind.config.js) and/or shared layout patterns so the site uses slightly smaller horizontal padding and a more compact maximum width where appropriate, without breaking responsiveness.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a marketing website for Aryan Worldwide (export of decorative items)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add a product gallery to the Aryan Worldwide website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Replace/update the site logo (current logo file: company-logo.png)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Replace existing product images on the site with user-provided videos and images",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Update the About Us page content with the user-provided “About Us” text",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Update Contact page details (phone, email, address) to the user-provided information",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Upload user-provided images to the “Our Product Catalog” section/page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add the 9 user-uploaded product images to the Product Gallery shown in the \"Our Product Catalog\" (Products page) by placing the image files in the frontend public assets and registering them in the gallery data source so they appear in the gallery grid and lightbox.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add the uploaded logo image to the About Us page (display/logo placement in About section)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Adjust the website UI to be more compact/app-like (denser layout, reduced spacing, more compact sections)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Aryan Worldwide",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

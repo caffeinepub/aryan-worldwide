@@ -1,0 +1,156 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Compact, app-like spacing pass across Aryan Worldwide pages",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "summary": "Tighten default section padding and inter-component spacing across main pages while preserving theme and content.",
+      "acceptanceCriteria": [
+        "Primary page sections use noticeably smaller vertical padding than the current py-20/py-32 patterns (e.g., reduced by ~30–50%) while preserving readability.",
+        "Grid/card layouts use smaller gaps and margins so more content fits above the fold on desktop and mobile.",
+        "No content is removed; all existing headings, paragraphs, and components remain present and readable without overflow or clipping at common breakpoints."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Reduce non-hero section vertical paddings (e.g., py-20 -> py-12/py-14), tighten heading block margins (e.g., mb-16 -> mb-10/mb-12), and reduce grid gaps (e.g., gap-8 -> gap-5/6) across Features, Categories Preview, Gallery Preview, and CTA sections without changing copy or removing content."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "modify",
+          "description": "Tighten Story/Values/Mission section spacing: reduce py-20 blocks, reduce grid gaps (e.g., gap-12 -> gap-8/10), and adjust internal space-y groups (e.g., space-y-6 -> space-y-4) while keeping all text and visuals intact."
+        },
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "modify",
+          "description": "Reduce vertical spacing across Category Visual, Categories Grid, Product Gallery, and Product Features sections; tighten grid gaps and card spacing (e.g., gap-8 -> gap-5/6, mb-16 -> mb-10/12) while preserving all category items and descriptions."
+        },
+        {
+          "path": "frontend/src/pages/ServicesPage.tsx",
+          "operation": "modify",
+          "description": "Make Services Grid, Process, and Capabilities sections denser by reducing py-20 blocks, tightening mb spacing, reducing grid gaps, and shortening inter-step vertical spacing (e.g., space-y-8 -> space-y-6) without changing user-facing text."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "modify",
+          "description": "Reduce spacing in the contact info + form section: tighten overall py-20, grid gaps (e.g., gap-12 -> gap-8/10), and internal space-y blocks so more content fits above the fold while keeping the same fields and copy."
+        },
+        {
+          "path": "frontend/src/components/home/GalleryPreview.tsx",
+          "operation": "modify",
+          "description": "Tighten gallery preview layout by reducing outer space-y, grid gaps, and card caption padding (e.g., p-4 -> p-3) while maintaining current visuals and interactions."
+        },
+        {
+          "path": "frontend/src/components/products/ProductGallery.tsx",
+          "operation": "modify",
+          "description": "Reduce spacing in the product gallery by tightening category filter gaps (gap-3 -> gap-2), gallery grid gaps (gap-6 -> gap-4/5), and card caption padding (p-4 -> p-3) without altering functionality (filter + lightbox)."
+        },
+        {
+          "path": "frontend/src/components/contact/InquiryForm.tsx",
+          "operation": "modify",
+          "description": "Make the inquiry form more compact by reducing form vertical rhythm (e.g., space-y-6 -> space-y-4/5), tightening field group spacing and textarea rows if appropriate, while ensuring no clipping and maintaining validation and success/error states."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Reduce header and footer vertical size and tighten typography/spacing while keeping navigation structure and responsiveness.",
+      "acceptanceCriteria": [
+        "Header height is reduced from the current tall appearance (e.g., container h-20 and large logo/text) to a more compact height while keeping the logo and “Aryan Worldwide” readable.",
+        "Desktop navigation spacing is reduced (smaller gaps and/or smaller font sizes) without causing wrapping on typical desktop widths.",
+        "Footer padding is reduced from the current large spacing (e.g., py-12, mt-12 blocks) to a denser layout while keeping all footer sections visible and legible.",
+        "Mobile navigation sheet remains functional and visually compact (no oversized paddings or fonts)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/layout/Header.tsx",
+          "operation": "modify",
+          "description": "Make the header more compact by reducing container height (e.g., h-20 -> h-14/16), logo size (e.g., h-12 w-12 -> smaller), brand text size (e.g., text-xl -> text-lg), and desktop nav spacing (e.g., gap-8 -> gap-5/6) while preserving existing routes and the mobile Sheet menu behavior."
+        },
+        {
+          "path": "frontend/src/components/layout/Footer.tsx",
+          "operation": "modify",
+          "description": "Reduce footer vertical padding (e.g., py-12 -> py-8/9), tighten grid gaps, and reduce the lower legal block spacing (e.g., mt-12/pt-8 -> smaller) while keeping all footer sections, links, and icons present and readable."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Make hero sections on all pages more compact by reducing hero padding and tightening heading/subheading sizing and spacing while preserving text and visuals.",
+      "acceptanceCriteria": [
+        "Each page hero uses reduced vertical padding compared to the current py-20 / md:py-32 patterns.",
+        "Hero headline and supporting text remain clearly readable on mobile and desktop, but occupy less vertical space (reduced margins/leading/size where appropriate).",
+        "Home page hero image (hero-banner.dim_1600x600.png) remains visible, properly sized, and does not dominate the viewport height."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Update the Home hero to use reduced vertical padding (e.g., py-20/md:py-32 -> smaller), tighten hero text block spacing (space-y and paragraph size/leading), and constrain the hero image presentation so frontend/public/assets/generated/hero-banner.dim_1600x600.png remains visible but takes less vertical dominance on typical viewports."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "modify",
+          "description": "Reduce About page hero padding and tighten hero heading/subheading sizing and spacing (e.g., space-y-6 -> smaller, adjust text sizes modestly) while keeping the same English copy and overall visual theme."
+        },
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "modify",
+          "description": "Reduce Products page hero padding and tighten hero typography/spacing without changing the hero text content or meaning."
+        },
+        {
+          "path": "frontend/src/pages/ServicesPage.tsx",
+          "operation": "modify",
+          "description": "Reduce Services page hero padding and tighten hero typography/spacing while keeping the same English hero text."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "modify",
+          "description": "Reduce Contact page hero padding and tighten hero typography/spacing while keeping all hero copy unchanged and readable."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Adjust Tailwind container defaults and shared layout patterns to reduce horizontal padding and slightly compact max width without breaking responsiveness.",
+      "acceptanceCriteria": [
+        "The default Tailwind container padding is reduced from the current value (currently 2rem) to a smaller value that yields a denser layout on mobile and desktop.",
+        "Pages that rely on the container class reflect the updated compact spacing without introducing horizontal overflow or cramped UI at small screen sizes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Update Tailwind theme.container defaults to reduce padding from 2rem to a smaller value (e.g., 1rem / responsive padding object) and slightly reduce the 2xl container width if appropriate, ensuring responsive layouts remain intact."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Align Home page container usage with the updated Tailwind container padding by reducing/removing redundant horizontal padding utilities (e.g., replace px-4 with a smaller value or rely more on container defaults) while preventing horizontal overflow at small breakpoints."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "modify",
+          "description": "Align About page container usage with updated Tailwind container padding by tightening/removing redundant px-4 where safe, keeping readability and avoiding cramped layout on mobile."
+        },
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "modify",
+          "description": "Align Products page container usage with updated Tailwind container padding; ensure wide media (category image) and grids remain responsive with no horizontal overflow."
+        },
+        {
+          "path": "frontend/src/pages/ServicesPage.tsx",
+          "operation": "modify",
+          "description": "Align Services page container usage with updated Tailwind container padding; ensure process layout and cards remain readable without overflow."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "modify",
+          "description": "Align Contact page container usage with updated Tailwind container padding; ensure cards and form fields do not feel cramped on mobile and do not overflow."
+        }
+      ]
+    }
+  ]
+}

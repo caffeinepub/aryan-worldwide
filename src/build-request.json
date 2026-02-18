@@ -1,0 +1,107 @@
+{
+  "kind": "build_request",
+  "title": "Make the website layout more compact and app-like",
+  "projectName": "Aryan Worldwide",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "text": "Reduce global layout spacing to make the site feel more compact and app-like by tightening default container padding, vertical section spacing, and inter-component gaps across all main pages (Home, About, Products, Services, Contact) while keeping the current visual theme and all content intact.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make it a compact app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary page sections use noticeably smaller vertical padding than the current py-20/py-32 patterns (e.g., reduced by ~30–50%) while preserving readability.",
+        "Grid/card layouts use smaller gaps and margins so more content fits above the fold on desktop and mobile.",
+        "No content is removed; all existing headings, paragraphs, and components remain present and readable without overflow or clipping at common breakpoints."
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Make the header and footer more compact by reducing their vertical height/padding and tightening typography and spacing, while preserving current navigation structure and responsiveness (desktop nav + mobile sheet menu). Update Header and Footer implementations accordingly.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make it a compact app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header height is reduced from the current tall appearance (e.g., container h-20 and large logo/text) to a more compact height while keeping the logo and “Aryan Worldwide” readable.",
+        "Desktop navigation spacing is reduced (smaller gaps and/or smaller font sizes) without causing wrapping on typical desktop widths.",
+        "Footer padding is reduced from the current large spacing (e.g., py-12, mt-12 blocks) to a denser layout while keeping all footer sections visible and legible.",
+        "Mobile navigation sheet remains functional and visually compact (no oversized paddings or fonts)."
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Update hero sections on all pages to be more compact by reducing hero vertical padding and slightly tightening heading/subheading sizing and spacing, while maintaining the same English user-facing text and the existing hero visuals (including the hero-banner image on the Home page).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make it a compact app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each page hero uses reduced vertical padding compared to the current py-20 / md:py-32 patterns.",
+        "Hero headline and supporting text remain clearly readable on mobile and desktop, but occupy less vertical space (reduced margins/leading/size where appropriate).",
+        "Home page hero image (hero-banner.dim_1600x600.png) remains visible, properly sized, and does not dominate the viewport height."
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Adjust Tailwind container defaults (in frontend/tailwind.config.js) and/or shared layout patterns so the site uses slightly smaller horizontal padding and a more compact maximum width where appropriate, without breaking responsiveness.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "make it a compact app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The default Tailwind container padding is reduced from the current value (currently 2rem) to a smaller value that yields a denser layout on mobile and desktop.",
+        "Pages that rely on the container class reflect the updated compact spacing without introducing horizontal overflow or cramped UI at small screen sizes."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui (read-only Shadcn components must be composed, not edited).",
+    "Do not edit any paths listed in SYSTEM_CONTEXT.frontend.immutablePaths.",
+    "Keep all user-facing text in English and do not change the meaning of existing copy.",
+    "Do not introduce new backend functionality; this is a UI/UX compaction change only."
+  ],
+  "nonGoals": [
+    "Adding new pages, new product features, or new admin features.",
+    "Changing branding colors to blue/purple or redesigning the theme; this request is strictly about denser spacing and a more compact app-like feel.",
+    "Any backend schema changes or inquiry/profile behavior changes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Prefer a compact, app-like UI with denser spacing and reduced section padding."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
